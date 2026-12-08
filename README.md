@@ -149,18 +149,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 47.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 53.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 69.6 |
+| Contract quality | 77.1 |
 | Contract governance | 35.6 |
-| Operational transparency | 15.8 |
-| Developer ergonomics | 40.5 |
-| Access clarity | 35.5 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 59.5 |
+| Access clarity | 42.6 |
 
-**Agent readiness 43.8** — agent-native
+**Agent readiness 42.9** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -173,7 +173,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -185,8 +185,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 33.9** — Payments
+**Regulatory alignment 28.6** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/astra/](https://apis.io/providers/astra/).
 
